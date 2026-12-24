@@ -1,3 +1,45 @@
+```gitignore
+# Python cache files
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
 .venv/
-pycache/
-*.pycache
+venv/
+env/
+
+# Environment variables
+.env
+.env.*
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary and log files
+*.log
+*.tmp
+*.bak
+
+# Testing and coverage
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+
+# SQLite temporary files
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Build files
+build/
+dist/
+*.egg-info/
